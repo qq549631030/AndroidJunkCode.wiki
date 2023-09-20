@@ -98,3 +98,8 @@ build/generated/source/junk
 build/generated/java/generateXXXJunkCode   
 build/generated/res/generateXXXJunkCode   
 build/generated/source/junk/XXX/AndroidManifest.xml
+
+### 自定义
+如果不想用插件默认生成的代码，也可以自定义  
+[1、自定义（部分）]()  
+[2、自定义（完全）]()
