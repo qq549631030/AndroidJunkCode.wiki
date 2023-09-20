@@ -102,4 +102,4 @@ build/generated/source/junk/XXX/AndroidManifest.xml
 ### 自定义
 如果不想用插件默认生成的代码，也可以自定义  
 [1、自定义（部分）](https://github.com/qq549631030/AndroidJunkCode/wiki/1.%E8%87%AA%E5%AE%9A%E4%B9%89(%E9%83%A8%E5%88%86))  
-[2、自定义（完全）]()
+[2、自定义（完全）](https://github.com/qq549631030/AndroidJunkCode/wiki/2.%E8%87%AA%E5%AE%9A%E4%B9%89(%E5%AE%8C%E5%85%A8))
