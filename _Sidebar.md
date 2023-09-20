@@ -1,0 +1,14 @@
+## 部分自定义
+* packageCreator
+* activityCreator
+* classNameCreator
+* methodNameCreator
+* drawableCreator
+* stringCreator
+* keepCreator
+* typeGenerator
+* methodGenerator
+## 完全自定义
+* javaGenerator
+* resGenerator
+* manifestGenerator
