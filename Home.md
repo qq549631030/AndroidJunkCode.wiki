@@ -1,9 +1,4 @@
-# Android垃圾代码生成插件
-
-此插件用于做马甲包时，减小马甲包与主包的代码相似度，避免被某些应用市场识别为马甲包。
-
 ### 使用方法
-
 根目录的build.gradle中：
 
 ```
@@ -90,7 +85,7 @@ androidJunkCode {
 -keep class cn.hx.plugin.ui.** {*;}
 ```
 
-### 打包
+### 打包方式
 
 执行配置变体的打包命令：assembleXXX（XXX是你配置的变体，如：assembleRelease、assembleFreeRelease）
 
