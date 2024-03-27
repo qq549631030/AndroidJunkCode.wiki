@@ -38,11 +38,18 @@ androidJunkCode {
 ```
 **注：从1.3.1开始本库已经上传到Gradle Plugin Portal 可直接这样使用**
 
+根目录的build.gradle中：
 ```groovy
 plugins {
     //插件id和前面mavenCentral的不一样
     //开头是io.github不是com.github
-    id "io.github.qq549631030.android-junk-code" version "x.x.x"
+    id "io.github.qq549631030.android-junk-code" version "x.x.x" apply false
+}
+```
+app目录的build.gradle模块中：
+```groovy
+plugins {
+    id "io.github.qq549631030.android-junk-code"
 }
 
 androidJunkCode {
