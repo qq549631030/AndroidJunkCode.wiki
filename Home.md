@@ -101,10 +101,14 @@ androidJunkCode {
 *AGP 7.4.0以前*
 build/generated/source/junk  
 
-*AGP 7.4.0以后 （XXX是你配置的变体首字母大写，如：Release、FreeRelease）*
+*AGP 7.4.0 - 8.11.X（XXX是你配置的变体首字母大写，如：Release、FreeRelease）*  
 build/generated/java/generateXXXJunkCode   
 build/generated/res/generateXXXJunkCode   
-build/generated/source/junk/XXX/AndroidManifest.xml
+build/generated/source/junk/XXX/AndroidManifest.xml  
+build/generated/source/junk/XXX/proguard-rules.pro  
+
+*AGP 8.12.0 以后
+build/generated/source/junk  
 
 ### 自定义
 如果不想用插件默认生成的代码，也可以自定义  
